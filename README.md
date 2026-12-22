@@ -140,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3903-smallest-stable-index-i](https://github.com/Ayushi1245/dsa/tree/master/3903-smallest-stable-index-i) |
+## Database
+|  |
+| ------- |
+| [0608-tree-node](https://github.com/Ayushi1245/dsa/tree/master/0608-tree-node) |
 <!---LeetCode Topics End-->
