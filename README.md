@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/Ayushi1245/dsa/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/Ayushi1245/dsa/tree/master/0619-biggest-single-number) |
 | [1070-product-sales-analysis-iii](https://github.com/Ayushi1245/dsa/tree/master/1070-product-sales-analysis-iii) |
+| [1164-product-price-at-a-given-date](https://github.com/Ayushi1245/dsa/tree/master/1164-product-price-at-a-given-date) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Ayushi1245/dsa/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1789-primary-department-for-each-employee](https://github.com/Ayushi1245/dsa/tree/master/1789-primary-department-for-each-employee) |
 <!---LeetCode Topics End-->
